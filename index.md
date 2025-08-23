@@ -95,7 +95,7 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 <div style="text-align: center;">
   <iframe 
-    src="https://lookerstudio.google.com/embed/reporting/0f45bae0-6196-4436-a51e-8e2c5df4f2bc/page/p_3jv9q1g1fc" 
+    src="https://lookerstudio.google.com/embed/reporting/0f45bae0-6196-4436-a51e-8e2c5df4f2bc/page/GWEeD" 
     width="100%" 
     height="600" 
     style="max-width: 800px; border: none;" 
