@@ -24,7 +24,7 @@ Welcome to my GitHub portfolio! I'm an Electronics and Communications Engineer w
     height="600" 
     frameborder="0" 
     allowfullscreen
-    style="max-width: 800px; border: none;">
+    style="max-width: 1200px; border: none;">
   </iframe>
 </div>
 
