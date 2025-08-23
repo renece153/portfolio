@@ -1,0 +1,33 @@
+# _config.yml
+
+title: Rey Lawrence Torrecampo
+description: Integrating Business Insights with Dev Proficiency & RDBMS Expertise
+baseurl: "" # Leave blank if deploying to root of GitHub Pages
+url: "https://yourusername.github.io" # Replace with your GitHub Pages URL
+
+# Build settings
+markdown: kramdown
+theme: minima # You can swap this with another Jekyll theme
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Author info
+author:
+  name: Rey Lawrence Torrecampo
+  email: your.email@example.com
+
+# Social links
+social:
+  linkedin: https://www.linkedin.com/in/rey-lawrence-torrecampo-ece/
+  github: https://github.com/yourusername
+  website: https://reytorremis.github.io/rey_sample_works/
+
+# Navigation (optional)
+nav:
+  - title: Home
+    url: /
+  - title: Projects
+    url: /projects
+  - title: Contact
+    url: /contact
