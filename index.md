@@ -1,3 +1,8 @@
+---
+layout: default
+title: Rey Lawrence Torrecampo
+---
+
 # 👋 Hi, I'm Rey Lawrence Torrecampo
 
 **Integrating Business Insights with Dev Proficiency & RDBMS Expertise**
