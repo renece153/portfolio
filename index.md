@@ -3,9 +3,7 @@ layout: default
 title: Rey Lawrence Torrecampo
 ---
 
-# 👋 Hi, I'm Rey Lawrence Torrecampo
-
-## **Integrating Business Insights with Dev Proficiency & RDBMS Expertise**
+# Rey's Portfolio
 
 Welcome to my GitHub portfolio! 
 
@@ -22,9 +20,9 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
 
-**Tools:** Looker, Microsoft Excel
+**Tools:** *Looker, Microsoft Excel*
 
-**Skills:** Data Analysis, Visualization, Statistical Modeling
+**Skills:** *Data Analysis, Visualization, Statistical Modeling*
 
 <div style="text-align: center;">
   <iframe 
