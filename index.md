@@ -11,7 +11,7 @@ Welcome to my GitHub portfolio!
 
 ## Professional Summary
 
-I'm an Electronics and Communications Engineer with a passion for data analysis, backend development, and building scalable systems. Below are some of the projects I've worked on—each one reflects my curiosity, technical depth, and drive to solve real-world problems.
+A multidisciplinary full stack data professional with a strong foundation in building end-to-end solutions, automated workflows, and interconnected systems. Below are some of the projects I've worked on—each one reflects my curiosity, technical depth, and drive to solve real-world problems.
 
 ---
 
