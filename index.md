@@ -12,9 +12,8 @@ Welcome to my GitHub portfolio!
 A multidisciplinary full stack data professional with a strong foundation in building end-to-end solutions, automated workflows, and interconnected systems. Below are some of the projects I've worked on—each one reflects my curiosity, technical depth, and drive to solve real-world problems.
 
 ---
-
-## 📊 Projects
-
+## 📈 Dashboards
+---
 ### 🧠 Data Analysis on Education for COVID
 **Summary:** 
 
@@ -31,6 +30,24 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
     height="600" 
     frameborder="0" 
     allowfullscreen
+    style="max-width: 800px; border: none;">
+  </iframe>
+</div>
+
+---
+
+### 🇵🇭 Filipino Migration Analysis
+**Summary:** Used Tableau and SQL to visualize migration trends. Data cleaning via MS SQL Server and Excel.  
+**Tools:** *Tableau, MS SQL Server, Excel*
+**Skills:** *Data Cleaning, Dashboards*
+
+<div style="text-align: center;">
+  <iframe 
+    src="https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" 
+    width="100%" 
+    height="800" 
+    frameborder="0" 
+    allowfullscreen
     style="max-width: 1200px; border: none;">
   </iframe>
 </div>
@@ -44,19 +61,21 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
 
 ---
 
+## 📈 Dashboards
+
 ### 🚇 Compass Travel Expense Tracker
-**Summary:** Analyzed Vancouver transit expenses using PostgreSQL and Python.  
-**Tools:** PostgreSQL, SQL, Python  
-**Skills:** Data Engineering, Visualization, Cost Analysis
+**Summary:** 
+
+A simple analysis on the amount spent for Translink by analzing Monthly Pass and cash value loading. The data set is manually extracted from Translink and loaded in a Postgres Database. However, the RDBMS was shut down due to incuring cost.
+
+**Tools:** *PostgreSQL, SQL, Python*
+**Skills:** *Data Engineering, Visualization, Cost Analysis*
+
+[Transportation Data Python Notebook]([https://colab.research.google.com/drive/your-notebook-id](https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
 
 ---
 
-### 🌍 Filipino Migration Analysis
-**Summary:** Used Tableau and SQL to visualize migration trends. Data cleaning via MS SQL Server and Excel.  
-**Tools:** Tableau, MS SQL Server, Excel  
-**Skills:** Data Cleaning, Dashboarding, Presentation Design
 
----
 
 ### 🚴 Google Data Analyst Case Study: Bike-Share Analysis
 **Summary:** Processed 2GB+ of bike-share data using SQL and Python, visualized in Looker and Jupyter.  
