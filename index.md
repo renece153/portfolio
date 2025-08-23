@@ -19,13 +19,12 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 ### 🧠 Data Analysis on Education for COVID
 **Summary:** 
+
 An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
 
-**Tools:** 
-Looker, Microsoft Excel
+**Tools:** Looker, Microsoft Excel
 
-**Skills:** 
-Data Analysis, Visualization, Statistical Modeling
+**Skills:** Data Analysis, Visualization, Statistical Modeling
 
 <div style="text-align: center;">
   <iframe 
