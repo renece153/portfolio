@@ -17,7 +17,6 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 ---
 ### 🧠 Data Analysis on Education for COVID
 - **Summary:** An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
-
 - **Tools:** _Looker, Microsoft Excel_
 - **Skills:** _Data Analysis, Visualization, Statistical Modeling_
 
@@ -83,7 +82,7 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 - **Tools:** _PostgreSQL, SQL, Python_
 - **Skills:** _Data Engineering, Visualization, Cost Analysis_
 
-[Transportation Data Python Notebook]((https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
+🔗 [Transportation Data Python Notebook](https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing)
 
 ---
 
@@ -96,7 +95,7 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 <div style="text-align: center;">
   <iframe 
-    src="https://lookerstudio.google.com/reporting/0f45bae0-6196-4436-a51e-8e2c5df4f2bc" 
+    src="https://lookerstudio.google.com/embed/reporting/0f45bae0-6196-4436-a51e-8e2c5df4f2bc" 
     width="100%" 
     height="600" 
     frameborder="0" 
@@ -107,7 +106,7 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 **Jupyter Notebook**
 
-[Google Data Analyst Case Study: Bike-Share Analysis]((https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
+🔗 [Google Data Analyst Case Study: Bike-Share Analysis](https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing)
 
 ---
 
@@ -134,9 +133,9 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 ---
 
 ### 🤖 Telegram Bot Integration
-**Summary:** Created a Telegram bot hosted on AWS EC2, integrated with MySQL and APIs for messaging.  
-**Tools:** _Python, AWS EC2, MySQL, Twilio, Mailgun _
-**Skills:** _Bot Development, API Integration, Cloud Deployment  _
+- **Summary:** Created a Telegram bot hosted on AWS EC2, integrated with MySQL and APIs for messaging.  
+- **Tools:** _Python, AWS EC2, MySQL, Twilio, Mailgun _
+- **Skills:** _Bot Development, API Integration, Cloud Deployment  _
 
 🔗 [Github Page](https://renece153.github.io/telegram_bot/)
 
