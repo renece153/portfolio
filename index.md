@@ -16,12 +16,10 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 ---
 ### 🧠 Data Analysis on Education for COVID
-**Summary:** 
+**Summary:** An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
 
-An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
-
-**Tools:** *Looker, Microsoft Excel*
-**Skills:** *Data Analysis, Visualization, Statistical Modeling*
+**Tools:** _Looker, Microsoft Excel_
+**Skills:** _Data Analysis, Visualization, Statistical Modeling_
 
 <div style="text-align: center;">
   <iframe 
@@ -36,35 +34,35 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
 
 ---
 
-### 🚗 MMDA Traffic Analysis
-**Summary:**
-
-This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
+### 🚦 MMDA Traffic Analysis
+**Summary:** This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
 
 **Tools:** _Tableau, MS SQL Server, Excel_
-**Skills:** _Data Cleaning, Dashboards_
+**Skills:** _Data Cleaning, Behavioral Analysis_
 
-📊 [Click here to view the live dashboard](https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1)
-
-[![MMDA Dashboard Preview](https://public.tableau.com/static/images/MM/MMDADashboard-Sample/Dashboard1/1_rss.png)](https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1)
+<div style="text-align: center;">
+  <a href="https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1">
+    <img src="https://public.tableau.com/static/images/MM/MMDADashboard-Sample/Dashboard1/1_rss.png" alt="MMDA Dashboard Preview" />
+  </a>
+</div>
 
 ---
 
 ### ✈️ Filipino Migration Analysis
-**Summary:**
-
-This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
-
+**Summary:** This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
 **Tools:** _Tableau, MS SQL Server, Excel_
 **Skills:** _Data Cleaning, Dashboards_
 
-**DASHBOARD*
+**DASHBOARD**
 
-📊 [View the interactive dashboard](https://public.tableau.com/views/LinangSP801-Dashboard/AvgMigrationforCountryandTrend)
-
-[![Dashboard Preview](https://public.tableau.com/static/images/Li/LinangSP801-Dashboard/AvgMigrationforCountryandTrend/1_rss.png)](https://public.tableau.com/views/LinangSP801-Dashboard/AvgMigrationforCountryandTrend)
+<div style="text-align: center;">
+  <a href="https://public.tableau.com/views/LinangSP801-Dashboard/AvgMigrationforCountryandTrend">
+    <img src="https://public.tableau.com/static/images/Li/LinangSP801-Dashboard/AvgMigrationforCountryandTrend/1_rss.png" alt="Dashboard Preview" />
+  </a>
+</div>
 
 **PPT DECK**
+
 <div style="text-align: center;">
   <iframe 
     src="https://docs.google.com/presentation/d/1lnjEUYQPrJt_RHJsBDATLCiE0famsivh/embed?start=false&loop=false&delayms=3000"
@@ -77,53 +75,60 @@ This project uses Tableau and SQL for analyzing traffic behaviour in the Philipp
 
 ---
 
-### 🗃️ Management Information System for Database Monitoring
-**Summary:** Retrofitted an inventory system with a relational database backend and web interface, deployed on AWS EC2.  
-**Tools:** SQL, Python, JavaScript, PHP, HTML/CSS  
-**Skills:** Full-Stack Development, RDBMS, IT Infrastructure Design
-
----
-
 ## 📓 Notebooks
+
 ---
 
 ### 🚈 Compass Travel Expense Tracker
-**Summary:** 
+**Summary:**  A simple analysis on the amount spent for Translink by analzing Monthly Pass and cash value loading. The data set is manually extracted from Translink and loaded in a Postgres Database. However, the RDBMS was shut down due to incuring cost.
 
-A simple analysis on the amount spent for Translink by analzing Monthly Pass and cash value loading. The data set is manually extracted from Translink and loaded in a Postgres Database. However, the RDBMS was shut down due to incuring cost.
+**Tools:** _PostgreSQL, SQL, Python_
+**Skills:** _Data Engineering, Visualization, Cost Analysis_
 
-**Tools:** *PostgreSQL, SQL, Python*
-**Skills:** *Data Engineering, Visualization, Cost Analysis*
-
-[Transportation Data Python Notebook]([https://colab.research.google.com/drive/your-notebook-id](https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
+[Transportation Data Python Notebook]((https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
 
 ---
 
 ### 🚴 Google Data Analyst Case Study: Bike-Share Analysis
-**Summary:** Processed 2GB+ of bike-share data using SQL and Python, visualized in Looker and Jupyter.  
-**Tools:** MS SQL, Python, Jupyter, Looker  
-**Skills:** ETL, Data Visualization, T-SQL
+**Summary:** This project utilizes Python visualization and Looker for analyzing bike-share data. The dataset includes over 50 CSV files totaling more than 2GB, initially loaded into MS SQL Server. After cleaning and transforming the data with SQL, it’s extracted to Google Sheets for easy access to Google services. Python and Jupyter Notebook are then used for data visualization. Finally, Looker serves as a dashboard for further data visualization. All files can be found in the google colab. 
+**Tools:** _MS SQL, Python, Jupyter, Looker _
+**Skills:** _ETL, Data Visualization, T-SQL_
+
+**DASHBOARD**
+
+<div style="text-align: center;">
+  <iframe 
+    src="https://lookerstudio.google.com/reporting/0f45bae0-6196-4436-a51e-8e2c5df4f2bc/page/GWEeD" 
+    width="100%" 
+    height="600" 
+    frameborder="0" 
+    allowfullscreen
+    style="max-width: 800px; border: none;">
+  </iframe>
+</div>
+
+**Jupyter Notebook**
+[Google Data Analyst Case Study: Bike-Share Analysis]((https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
+
+---
+
+## 📓 Software Development
 
 ---
 
 ### 🏥 Health Information Management System
 **Summary:** Built a mobile-accessible API system using AWS Lambda and MS SQL Server.  
-**Tools:** AWS Lambda, Python, T-SQL  
-**Skills:** API Development, Cloud Integration, Mobile Backend
+**Tools:** _AWS Lambda, Python, T-SQL _
+**Skills:** _ API Development, Cloud Integration, Mobile Backend_
+🔗 [Full Documentation](https://drive.google.com/file/d/17rDCuWskhmumeTC5LrPi2npBAy99ulI4/view?usp=drive_link)
 
 ---
 
-### 🍪 Kevin's Cookie Company Analysis
-**Summary:** A fictional business case analyzed using Python and Jupyter.  
-**Tools:** Python, Jupyter  
-**Skills:** Business Intelligence, Exploratory Data Analysis
-
----
-
-### 🚦 MMDA Traffic Analysis
-**Summary:** Visualized Philippine traffic patterns using Tableau and SQL.  
-**Tools:** Tableau, MS SQL Server  
-**Skills:** Data Cleaning, Behavioral Analysis
+### 🗃️ Management Information System for Database Monitoring
+**Summary:** Modify and retrofit inventory management systems to function with relational database systems through a web interface designed for operation on a Windows server (deployed via AWS). The programming languages involved include SQL, Python, JavaScript, PHP, CSS, and HTML. Regrettably, the system was deactivated due to accumulating expenses. However, all documentation remains accessible below.
+**Tools:** _SQL, Python, JavaScript, PHP, HTML/CSS_  
+**Skills:** _Full-Stack Development, RDBMS, IT Infrastructure Design_
+🔗 [Full Documentation](https://zenodo.org/records/8176445)
 
 ---
 
@@ -131,7 +136,7 @@ A simple analysis on the amount spent for Translink by analzing Monthly Pass and
 **Summary:** Created a Telegram bot hosted on AWS EC2, integrated with MySQL and APIs for messaging.  
 **Tools:** Python, AWS EC2, MySQL, Twilio, Mailgun  
 **Skills:** Bot Development, API Integration, Cloud Deployment  
-🔗 [Demo & Docs](https://reytorremis.github.io/rey_sample_works/telegrambot/)
+🔗 [Github Page](https://renece153.github.io/telegram_bot/)
 
 ---
 
