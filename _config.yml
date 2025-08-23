@@ -1,9 +1,10 @@
 # _config.yml
 
-title: Rey Lawrence Torrecampo
-description: Integrating Business Insights with Dev Proficiency & RDBMS Expertise
+title: Sample Works
+description: Portfolio of Rey Torrecampo
 baseurl: "" # Leave blank if deploying to root of GitHub Pages
 url: "https://renece153.github.io" # Replace with your GitHub Pages URL
+remote_theme: pages-themes/primer@v0.6.0
 
 # Build settings
 markdown: kramdown
@@ -11,6 +12,7 @@ theme: minima # You can swap this with another Jekyll theme
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-remote-theme
 
 # Author info
 author:
