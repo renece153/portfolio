@@ -17,8 +17,15 @@ Welcome to my GitHub portfolio! I'm an Electronics and Communications Engineer w
 **Summary:** Explores the impact of online education during the pandemic in the Philippines, focusing on mental health deterioration and socioeconomic barriers.  
 **Tools:** Looker, Microsoft Excel  
 **Skills:** Data Analysis, Visualization, Statistical Modeling
-<div style="margin-top: 1em;">
-  <iframe src="https://lookerstudio.google.com/embed/reporting/d9e2d119-8380-4992-9225-c2a7f9253f9b/page/axQOD" alignment="center" width="600" height="600" frameborder="0" allowfullscreen></iframe>
+<div style="text-align: center;">
+  <iframe 
+    src="https://lookerstudio.google.com/embed/reporting/d9e2d119-8380-4992-9225-c2a7f9253f9b/page/axQOD" 
+    width="100%" 
+    height="600" 
+    frameborder="0" 
+    allowfullscreen
+    style="max-width: 800px; border: none;">
+  </iframe>
 </div>
 
 ---
