@@ -1,9 +1,7 @@
-# _config.yml
-
 title: Sample Works
 description: Portfolio of Rey Torrecampo
 baseurl: "" # Leave blank if deploying to root of GitHub Pages
-url: "https://renece153.github.io" # Replace with your GitHub Pages URL
+url: "https://renece153.github.io"
 remote_theme: pages-themes/primer@v0.6.0
 
 # Build settings
@@ -23,5 +21,8 @@ social:
   linkedin: https://www.linkedin.com/in/rey-lawrence-torrecampo-ece/
   github: https://github.com/renece153
   website: https://renece153.github.io/portfolio/
+
+# Navigation (optional)
+nav:
   - title: Home
     url: /
