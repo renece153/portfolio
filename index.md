@@ -1,2 +1,90 @@
-# Rey's Sample Works
-### H3
+# 👋 Hi, I'm Rey Lawrence Torrecampo
+
+**Integrating Business Insights with Dev Proficiency & RDBMS Expertise**
+
+Welcome to my GitHub portfolio! I'm an Electronics and Communications Engineer with a passion for data analysis, backend development, and building scalable systems. Below are some of the projects I've worked on—each one reflects my curiosity, technical depth, and drive to solve real-world problems.
+
+---
+
+## 📊 Featured Projects
+
+### 🧠 Data Analysis on Education for COVID
+**Summary:** Explores the impact of online education during the pandemic in the Philippines, focusing on mental health deterioration and socioeconomic barriers.  
+**Tools:** Looker, Microsoft Excel  
+**Skills:** Data Analysis, Visualization, Statistical Modeling
+
+---
+
+### 🗃️ Management Information System for Database Monitoring
+**Summary:** Retrofitted an inventory system with a relational database backend and web interface, deployed on AWS EC2.  
+**Tools:** SQL, Python, JavaScript, PHP, HTML/CSS  
+**Skills:** Full-Stack Development, RDBMS, IT Infrastructure Design
+
+---
+
+### 🚇 Compass Travel Expense Tracker
+**Summary:** Analyzed Vancouver transit expenses using PostgreSQL and Python.  
+**Tools:** PostgreSQL, SQL, Python  
+**Skills:** Data Engineering, Visualization, Cost Analysis
+
+---
+
+### 🌍 Filipino Migration Analysis
+**Summary:** Used Tableau and SQL to visualize migration trends. Data cleaning via MS SQL Server and Excel.  
+**Tools:** Tableau, MS SQL Server, Excel  
+**Skills:** Data Cleaning, Dashboarding, Presentation Design
+
+---
+
+### 🚴 Google Data Analyst Case Study: Bike-Share Analysis
+**Summary:** Processed 2GB+ of bike-share data using SQL and Python, visualized in Looker and Jupyter.  
+**Tools:** MS SQL, Python, Jupyter, Looker  
+**Skills:** ETL, Data Visualization, T-SQL
+
+---
+
+### 🏥 Health Information Management System
+**Summary:** Built a mobile-accessible API system using AWS Lambda and MS SQL Server.  
+**Tools:** AWS Lambda, Python, T-SQL  
+**Skills:** API Development, Cloud Integration, Mobile Backend
+
+---
+
+### 🍪 Kevin's Cookie Company Analysis
+**Summary:** A fictional business case analyzed using Python and Jupyter.  
+**Tools:** Python, Jupyter  
+**Skills:** Business Intelligence, Exploratory Data Analysis
+
+---
+
+### 🚦 MMDA Traffic Analysis
+**Summary:** Visualized Philippine traffic patterns using Tableau and SQL.  
+**Tools:** Tableau, MS SQL Server  
+**Skills:** Data Cleaning, Behavioral Analysis
+
+---
+
+### 🤖 Telegram Bot Integration
+**Summary:** Created a Telegram bot hosted on AWS EC2, integrated with MySQL and APIs for messaging.  
+**Tools:** Python, AWS EC2, MySQL, Twilio, Mailgun  
+**Skills:** Bot Development, API Integration, Cloud Deployment  
+🔗 [Demo & Docs](https://reytorremis.github.io/rey_sample_works/telegrambot/)
+
+---
+
+## 🛠️ Technical Skills
+- **Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
+- **Databases:** PostgreSQL, MySQL, MS SQL Server
+- **Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
+- **Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
+
+---
+
+## 📫 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/rey-lawrence-torrecampo-ece/)
+- 🌐 [Personal Site](https://reytorremis.github.io/rey_sample_works/)
+- 📧 Email: [your.email@example.com]
+
+---
+
+Thanks for visiting! Feel free to explore my repositories or reach out if you'd like to collaborate.
