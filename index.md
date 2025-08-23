@@ -36,7 +36,7 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
 
 ---
 
-### 🇵🇭 Filipino Migration Analysis
+### :🇵🇭: Filipino Migration Analysis
 **Summary:** Used Tableau and SQL to visualize migration trends. Data cleaning via MS SQL Server and Excel.  
 **Tools:** *Tableau, MS SQL Server, Excel*
 **Skills:** *Data Cleaning, Dashboards*
