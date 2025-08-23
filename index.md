@@ -88,11 +88,4 @@ Welcome to my GitHub portfolio! I'm an Electronics and Communications Engineer w
 
 ---
 
-## 📫 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/rey-lawrence-torrecampo-ece/)
-- 🌐 [Personal Site](https://reytorremis.github.io/rey_sample_works/)
-- 📧 Email: [your.email@example.com]
-
----
-
 Thanks for visiting! Feel free to explore my repositories or reach out if you'd like to collaborate.
