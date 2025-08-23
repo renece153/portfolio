@@ -13,6 +13,7 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 
 ---
 ## 📈 Dashboards
+
 ---
 ### 🧠 Data Analysis on Education for COVID
 **Summary:** 
@@ -20,7 +21,6 @@ A multidisciplinary full stack data professional with a strong foundation in bui
 An in-depth analysis on Covid's impact in Philippine Education.  Using statistical models, quantitative and qualitative analysis and data visualization, this study explores 1) deterioration of mental health and its adverse effect in online education and 2) the social and economical factors that hindred online education.  
 
 **Tools:** *Looker, Microsoft Excel*
-
 **Skills:** *Data Analysis, Visualization, Statistical Modeling*
 
 <div style="text-align: center;">
@@ -36,12 +36,44 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
 
 ---
 
-### :🇵🇭: Filipino Migration Analysis
-**Summary:** Used Tableau and SQL to visualize migration trends. Data cleaning via MS SQL Server and Excel.  
-**Tools:** *Tableau, MS SQL Server, Excel*
-**Skills:** *Data Cleaning, Dashboards*
+### 🚗 MMDA Traffic Analysis
+**Summary:**
 
-<div class='tableauPlaceholder' id='viz1755968770836' style='position: relative'><noscript><a href='#'><img alt='MMDA Dashboard Sample ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;MM&#47;MMDADashboard-Sample&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='MMDADashboard-Sample&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;MM&#47;MMDADashboard-Sample&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1755968770836');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='927px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
+
+**Tools:** _Tableau, MS SQL Server, Excel_
+**Skills:** _Data Cleaning, Dashboards_
+
+📊 [Click here to view the live dashboard](https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1)
+
+[![MMDA Dashboard Preview](https://public.tableau.com/static/images/MM/MMDADashboard-Sample/Dashboard1/1_rss.png)](https://public.tableau.com/views/MMDADashboard-Sample/Dashboard1)
+
+---
+
+### ✈️ Filipino Migration Analysis
+**Summary:**
+
+This project uses Tableau and SQL for analyzing traffic behaviour in the Philippines. Cleaning is done using MS SQL Server. SQL is the programming language for analyzing the data.
+
+**Tools:** _Tableau, MS SQL Server, Excel_
+**Skills:** _Data Cleaning, Dashboards_
+
+**DASHBOARD*
+
+📊 [View the interactive dashboard](https://public.tableau.com/views/LinangSP801-Dashboard/AvgMigrationforCountryandTrend)
+
+[![Dashboard Preview](https://public.tableau.com/static/images/Li/LinangSP801-Dashboard/AvgMigrationforCountryandTrend/1_rss.png)](https://public.tableau.com/views/LinangSP801-Dashboard/AvgMigrationforCountryandTrend)
+
+**PPT DECK**
+<div style="text-align: center;">
+  <iframe 
+    src="https://docs.google.com/presentation/d/1lnjEUYQPrJt_RHJsBDATLCiE0famsivh/embed?start=false&loop=false&delayms=3000"
+    frameborder="0" 
+    width="960" 
+    height="569" 
+    allowfullscreen>
+  </iframe>
+</div>
 
 ---
 
@@ -52,9 +84,10 @@ An in-depth analysis on Covid's impact in Philippine Education.  Using statistic
 
 ---
 
-## 📈 Dashboards
+## 📓 Notebooks
+---
 
-### 🚇 Compass Travel Expense Tracker
+### 🚈 Compass Travel Expense Tracker
 **Summary:** 
 
 A simple analysis on the amount spent for Translink by analzing Monthly Pass and cash value loading. The data set is manually extracted from Translink and loaded in a Postgres Database. However, the RDBMS was shut down due to incuring cost.
@@ -65,8 +98,6 @@ A simple analysis on the amount spent for Translink by analzing Monthly Pass and
 [Transportation Data Python Notebook]([https://colab.research.google.com/drive/your-notebook-id](https://colab.research.google.com/drive/1NdTEyaCMcY-cBJlOcmXoGG16lMLZ7jZ4?usp=sharing))
 
 ---
-
-
 
 ### 🚴 Google Data Analyst Case Study: Bike-Share Analysis
 **Summary:** Processed 2GB+ of bike-share data using SQL and Python, visualized in Looker and Jupyter.  
