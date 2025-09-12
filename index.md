@@ -42,10 +42,10 @@ Sincerely,
   <summary>🛠️ Skills</summary>
   
 ## 🛠️ Technical Skills
--**Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
--**Databases:** PostgreSQL, MySQL, MS SQL Server
--**Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
--**Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
+- **Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
+- **Databases:** PostgreSQL, MySQL, MS SQL Server
+- **Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
+- **Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
 
 ---
 ## 📈 Experience
