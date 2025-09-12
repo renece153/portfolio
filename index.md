@@ -30,12 +30,11 @@ Dear Vizzion Hiring Team,
 
 <p> I look forward to the opportunity to bring my energy, curiosity, and technical skills to your team. </p>
 
-<div right-alignment> 
 Sincerely,
 
 **Rey Torrecampo** 
+
 ---
-<div>
 </div>
 </details>
 
