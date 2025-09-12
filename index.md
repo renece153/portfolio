@@ -34,13 +34,13 @@ Dear Vizzion Hiring Team,
 Sincerely,
 
 **Rey Torrecampo** 
+---
 <div>
 </div>
 </details>
----
+
 <details>
   <summary>🛠️ Skills</summary>
-  
 ## 🛠️ Technical Skills
 - **Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
 - **Databases:** PostgreSQL, MySQL, MS SQL Server
@@ -89,10 +89,12 @@ Sincerely,
 <details>
   <summary>🌱 Outside Work</summary>
 ---
-  Outside of work, I enjoy mentoring junior developers, contributing to open-source projects, and exploring new technologies.  
-  I also value time spent hiking around BC, reading about tech trends, and connecting with peers in the local developer community.
-
-
+  I volunteer at:
+1. Big Brothers of Greater Vancouver (Math Tutor)
+2. Volunteer at AniRevo (Anime Revolution)
+3. Volunteer at Pinoy Burnaby Burnaby
+4. Volunteer at S.U.C.C.E.S.S.
+5. Previously Volunteer for B.E.S.T. (Better Environmentally Sound Transportation)
 ---
 </details>
 
