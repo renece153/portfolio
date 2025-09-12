@@ -40,11 +40,12 @@ Sincerely,
 
 <details>
   <summary>🛠️ Skills</summary>
+  
 ## 🛠️ Technical Skills
-- **Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
-- **Databases:** PostgreSQL, MySQL, MS SQL Server
-- **Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
-- **Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
+-**Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
+-**Databases:** PostgreSQL, MySQL, MS SQL Server
+-**Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
+-**Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
 
 ---
 ## 📈 Experience
@@ -88,12 +89,14 @@ Sincerely,
 <details>
   <summary>🌱 Outside Work</summary>
 ---
+  
   I volunteer at:
 1. Big Brothers of Greater Vancouver (Math Tutor)
 2. Volunteer at AniRevo (Anime Revolution)
 3. Volunteer at Pinoy Burnaby Burnaby
 4. Volunteer at S.U.C.C.E.S.S.
 5. Previously Volunteer for B.E.S.T. (Better Environmentally Sound Transportation)
+
 ---
 </details>
 
