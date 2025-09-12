@@ -8,8 +8,10 @@ title: Rey Lawrence Torrecampo
 
 **ERP Data Analyst Intern**  
 Vancouver, BC  
-📧 rey.torrecampo@email.com 
+📧 rey.torrecampo@email.com
+
 🌐 [Portfolio](https://renece153.github.io/portfolio/)
+
 🔗 [Linkedin](https://www.linkedin.com/in/rey-lawrence-torrecampo-ece/)
 ---
 <details>
