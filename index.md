@@ -12,7 +12,7 @@ Vancouver, BC
 🌐 GitHub Profile | LinkedIn Profile
 
 ---
-details>
+<details>
   <summary>📄 Cover Letter</summary>
   
 ## Cover Letter
