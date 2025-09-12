@@ -38,21 +38,17 @@ Sincerely,
 </div>
 </details>
 ---
-
+<details>
+  <summary>🛠️ Skills</summary>
+  
 ## 🛠️ Technical Skills
-
-- **Languages & Frameworks**: C#, .NET, ASP.NET, PHP  
-- **Web Technologies**: HTML, CSS, JavaScript  
-- **Databases**: SQL  
-- **Software Practices**: Object-Oriented Programming, Agile Methodologies  
-- **Tools**: Git, CI/CD, DevOps  
-- **Cloud Platforms**: Azure, AWS  
-- **Other**: RESTful APIs, Microservices, Multithreaded Applications, Performance Optimization
+- **Languages:** Python, SQL, JavaScript, PHP, HTML/CSS
+- **Databases:** PostgreSQL, MySQL, MS SQL Server
+- **Tools:** Tableau, Looker, Jupyter, AWS EC2, Lambda
+- **Concepts:** Data Analysis, RDBMS, API Development, Cloud Infrastructure
 
 ---
-
-## 📈 Projects & Experience
-
+## 📈 Experience
 - **ERP Go-Live Contributor** at Kardium  
   Supported cross-functional teams during a major enterprise system rollout.
 
@@ -62,45 +58,42 @@ Sincerely,
 - **Collaborator & Communicator**  
   Worked closely with engineers, managers, and stakeholders to deliver high-quality solutions.
 
----
+## 💼 Projects
 
-## 📚 Continuous Learning
+### 🏥 Health Information Management System
+- **Summary:** Built a mobile-accessible API system using AWS Lambda and MS SQL Server.  
+- **Tools:** _AWS Lambda, Python, T-SQL _
+- **Skills:** _ API Development, Cloud Integration, Mobile Backend_
 
-I dedicate time weekly to professional development, staying current with industry trends and emerging technologies.
-
----
-
-  Dear Vizzion Hiring Team,
-
-  I’m excited to apply for the Software Engineer position at Vizzion. With hands-on experience in enterprise systems and a strong foundation in software development, I’m eager to contribute to your mission of delivering high-quality road imagery solutions.
-
-  During my time at Kardium, I supported the ERP go-live release and collaborated across departments to ensure data integrity and performance. I’m passionate about building tools that solve real-world problems and thrive in environments that value integrity, innovation, and long-term impact.
-
-  Sincerely,  
-  **Rey Torrecampo**
+🔗 [Full Documentation](https://drive.google.com/file/d/17rDCuWskhmumeTC5LrPi2npBAy99ulI4/view?usp=drive_link)
 
 ---
 
-<details>
-  <summary>🛠️ Skills</summary>
+### 🗃️ Management Information System for Database Monitoring
+- **Summary:** Modify and retrofit inventory management systems to function with relational database systems through a web interface designed for operation on a Windows server (deployed via AWS). The programming languages involved include SQL, Python, JavaScript, PHP, CSS, and HTML. Regrettably, the system was deactivated due to accumulating expenses. However, all documentation remains accessible below.
+- **Tools:** _SQL, Python, JavaScript, PHP, HTML/CSS_ 
+- **Skills:** _Full-Stack Development, RDBMS, IT Infrastructure Design_
 
-  - C#, .NET, ASP.NET  
-  - SQL, HTML, JavaScript  
-  - RESTful APIs, Microservices  
-  - Azure, AWS, CI/CD  
-  - Object-Oriented Programming, Agile  
-  - DevOps, Git, PHP
+🔗 [Full Documentation](https://zenodo.org/records/8176445)
+
+---
+
+### 🤖 Telegram Bot Integration
+- **Summary:** Created a Telegram bot hosted on AWS EC2, integrated with MySQL and APIs for messaging.  
+- **Tools:** _Python, AWS EC2, MySQL, Twilio, Mailgun _
+- **Skills:** _Bot Development, API Integration, Cloud Deployment  _
+
+🔗 [Github Page](https://renece153.github.io/telegram_bot/)
 
 </details>
-
----
-
 <details>
   <summary>🌱 Outside Work</summary>
-
+---
   Outside of work, I enjoy mentoring junior developers, contributing to open-source projects, and exploring new technologies.  
   I also value time spent hiking around BC, reading about tech trends, and connecting with peers in the local developer community.
 
+
+---
 </details>
 
 © 2025 Rey Torrecampo
